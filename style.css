@@ -250,18 +250,18 @@ body{
 .testimonial-feature{
     margin-top: 50px;
     display: flex;
-    align-items: center;
-    gap: 50px;
+    justify-content: space-between;
+    gap: 30px;
     flex-wrap: wrap;
 }
 .testimonial-card{
-    width: 30%;
+    width: 25%;
     background-color: #FAFFFB;
     padding: 30px;
     border-radius: 10px;
     box-shadow: 4px 5px 5px rgba(157, 157, 157, 0.5);
     font-size: 16px;
-    min-width: 300px;
+    min-width: 200px;
 }
 .testimonial-client{
     display: flex;
@@ -389,7 +389,7 @@ body{
 }
 
 
-@media  screen and (max-width:700px) {
+@media  screen and (max-width:768px) {
     body{
         overflow-x: hidden;
     }
@@ -419,5 +419,12 @@ body{
     }
     .stats-cards{
         flex-direction: column;
+    }
+    .testimonial-feature{
+        flex-direction: column;
+    }
+    .testimonial-card{
+        width: 80%;
+        margin: 0 auto;
     }
 }
